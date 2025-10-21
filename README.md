@@ -1,0 +1,20 @@
+# Resovling DGX Spark Issues
+
+1. Host cannot connect (and already exists)
+    
+    This started when the Nvidia Sync could not connect with the host (DGX Spark). It said the daemon was not started. I probably did too much but the following is what got me back connected to the host. 
+
+    - For this one I removed the ssh keys from the host and my Mac.
+    
+    - Then I went to `~/.ssh/authorized_keys` on the host removed the entry their.
+
+    - In the `known_hosts` file and the `known_hosts.old` on both the host and on the Mac, remove what pertains to DGX Spark and your Mac. In other words, 
+
+    - On my Mac, go to `/Users/<username>/Library/Application Support/NVIDIA/Sync/config/ssh_config`
+    and remove what you find there.
+
+    - I also uninstalled/reinstalled Nvidia Sync.
+
+    - I removed the `.nvwb` folder from my Mac. **Wrong thing to do** because this file pertains to Nvidia Workbench. I had to do a uninstall/reinstall to get that back. **DO NOT REMOVE .nvwb** 
+
+
