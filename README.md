@@ -19,4 +19,5 @@
 
     - I *also* removed the `.nvwb` folder from my Mac. **Wrong thing to do** because this file pertains to Nvidia Workbench. I had to do a uninstall/reinstall to get that back. **DO NOT REMOVE .nvwb** 
 
+    - this [url](https://forums.developer.nvidia.com/t/dgx-spark-gb10-faq/347344) gave me some clue. 
 
