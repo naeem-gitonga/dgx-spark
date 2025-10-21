@@ -2,7 +2,7 @@
 
 1. Host cannot connect (and already exists)
     
-    This started when the Nvidia Sync could not connect with the host (DGX Spark). It said the daemon was not started. I probably did too much but the following is what got me back connected to the host. 
+    This started when the Nvidia Sync could not connect with the host (DGX Spark). It had been working fine and then it said the daemon was not started. I probably did too much but the following is what got me back connected to the host. 
 
     - For this one I removed the ssh keys from the host and my Mac.
     
@@ -15,6 +15,8 @@
 
     - I also uninstalled/reinstalled Nvidia Sync.
 
-    - I removed the `.nvwb` folder from my Mac. **Wrong thing to do** because this file pertains to Nvidia Workbench. I had to do a uninstall/reinstall to get that back. **DO NOT REMOVE .nvwb** 
+    - After you do the reinstall it will require you to add a device to begin once you open Nvidia Sync. Enter the details for the host as before and it should connect.
+
+    - I *also* removed the `.nvwb` folder from my Mac. **Wrong thing to do** because this file pertains to Nvidia Workbench. I had to do a uninstall/reinstall to get that back. **DO NOT REMOVE .nvwb** 
 
 
